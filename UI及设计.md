@@ -1,2 +1,2 @@
 # 动画库
-## [Inspira UI](https://inspira-ui.com/) **_Vue_**
+## [Inspira UI](https://inspira-ui.com/) Vue版
